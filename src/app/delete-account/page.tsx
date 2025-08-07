@@ -12,7 +12,7 @@ export default function DeleteAccountPage() {
       <h1 className="text-3xl font-bold mb-4">Delete Your Account</h1>
 
       <p className="mb-4">
-        We're sorry to see you go! Here's how you can permanently delete your
+        We&apos;re sorry to see you go! Here&apos;s how you can permanently delete your
         Localite account:
       </p>
 
@@ -25,7 +25,7 @@ export default function DeleteAccountPage() {
           Go to <strong>Profile → Settings</strong>
         </li>
         <li>
-          Tap <strong>"Delete Account"</strong>
+          Tap <strong>&ldquo;Delete Account&rdquo;</strong>
         </li>
         <li>Confirm the deletion</li>
       </ol>
